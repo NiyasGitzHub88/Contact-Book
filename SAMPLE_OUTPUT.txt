@@ -1,0 +1,32 @@
+CONTACT BOOK - SAMPLE RUN
+
+===================================
+           CONTACT BOOK
+===================================
+1. Add contact
+2. List all contacts
+3. Search contact
+4. Edit contact
+5. Delete contact
+6. Exit
+===================================
+Enter your choice (1-6): 1
+
+========== ADD CONTACT ==========
+Enter name: Aarav Kumar
+Enter phone number: 9876543210
+Enter email: aarav@example.com
+Contact added successfully!
+
+Enter your choice (1-6): 3
+
+========== SEARCH CONTACT ==========
+Enter all or part of the name: aar
+Found 1 matching contact(s):
+
+1. Name : Aarav Kumar
+   Phone: 9876543210
+   Email: aarav@example.com
+
+Enter your choice (1-6): 6
+Thank you for using Contact Book. Goodbye!
